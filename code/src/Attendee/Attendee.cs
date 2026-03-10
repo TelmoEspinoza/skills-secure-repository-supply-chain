@@ -12,7 +12,7 @@ namespace Attendees
             string destFileName = Path.Combine(destDirectory, entry.FullName);
             entry.ExtractToFile(destFileName);
         }
-        
+        //some method to add attendees to the list, for testing purposes we will just return true if the attendee exists and false if it doesn't
         public bool AddAttendee(string added)
         {
             if (added == "exists") {

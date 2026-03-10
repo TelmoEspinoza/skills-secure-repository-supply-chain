@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "nOpHa/UIDFI=",
+  "success": true,
+  "projectFilePath": "/Users/telmoespinoza/Documents/Azure Projects/GitSamples/skills-secure-repository-supply-chain/code/src/Attendee/Attendee.csproj",
+  "expectedPackageFiles": [
+    "/Users/telmoespinoza/.nuget/packages/microsoft.netcore.app.ref/5.0.0/microsoft.netcore.app.ref.5.0.0.nupkg.sha512",
+    "/Users/telmoespinoza/.nuget/packages/microsoft.aspnetcore.app.ref/5.0.0/microsoft.aspnetcore.app.ref.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
